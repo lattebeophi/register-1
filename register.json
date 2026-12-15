@@ -1,12 +1,12 @@
 {
   "$schema": "./schema/register.schema.json",
-  "openrepos.io": {},
-  "openrepos.org": {
-    "kubecell": {
-      "repo": "https://github.com/taosher/KubeCell",
-      "target": "kubecell.pages.dev"
+  "openrepos.io": {
+    "tgadocs": {
+      "repo": "https://github.com/The-Green-Alley/docs-platforms",
+      "target": "the-green-alley.github.io"
     }
   },
+  "openrepos.org": {},
   "openrepos.sh": {},
   "repos.one": {},
   "sourcepage.io": {},
